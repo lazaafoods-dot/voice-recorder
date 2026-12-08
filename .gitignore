@@ -1,2 +1,6 @@
-gradle-8.4-bin.zip
 gradle-8.4/
+gradle-8.4-bin.zip
+*.zip
+.gradle/
+build/
+local.properties
