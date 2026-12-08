@@ -1,3 +1,4 @@
 #!/bin/sh
-GRADLE_USER_HOME="${GRADLE_USER_HOME:-$HOME/.gradle}"
-exec gradle --gradle-user-home "$GRADLE_USER_HOME" "$@"
+GRADLE_HOME="$(pwd)/gradle-8.4"
+export PATH="$GRADLE_HOME/bin:$PATH"
+exec gradle "$@"
